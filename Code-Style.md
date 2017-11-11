@@ -4,8 +4,8 @@
 
 ```diff 
 - ### don't
-```
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         - android:text="Hello World"/>
+```
