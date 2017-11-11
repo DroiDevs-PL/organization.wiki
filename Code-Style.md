@@ -33,5 +33,15 @@
 public int getSize() {
    return this.size;
 }
+```
 
+* if there is more than return statement, then make an empty line before
+
+```diff 
++ do
+public int getModifiedSize() {
+   int modifiedSize = this.size + this.modifier;
+   
+   return modifiedSize;
+}
 ```
