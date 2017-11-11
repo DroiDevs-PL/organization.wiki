@@ -10,3 +10,10 @@
         android:text="@string/hello_world"
 ```
 
+```diff 
+- don't
+        textView.setText("So bad!");
+
++ do
+        textView.setText(R.string.great);
+```
