@@ -12,4 +12,26 @@
         textView.setText("So bad!");
 ```
 
-2. Do not use hardcoded values for text size, margins, paddings, etc.
+2. Do not use hardcoded values for text size, margins, paddings, etc. Use dimens.xml instead.
+
+```diff 
++ do
+        android:textSize="@dimen/base_text_size"
+        android:layout_marginTop="@dimen/base_margin"
+
+- don't
+        android:layout_marginTop="16dp"
+        android:textSize="16sp"
+```
+
+# VERTICAL SPACES
+### 1. return statement
+* if there is only return statement in method, no need to make empty line before.
+
+```diff 
++ do
+public int getSize() {
+   return this.size;
+}
+
+```
